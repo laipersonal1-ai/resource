@@ -1,0 +1,12 @@
+# Minecraft Resource Pack
+
+This repository hosts the Polymer-generated resource pack for our Fabric 26.3 Minecraft server (including Enderscape and Farmer's Delight textures).
+
+## Download
+Download the latest `resource_pack.zip_server.zip` from the **Releases** tab on the right.
+
+## Server Setup
+Add the direct download link and SHA-1 hash from the release to your `server.properties`:
+- `require-resource-pack=true`
+- `resource-pack=<DIRECT_DOWNLOAD_URL>`
+- `resource-pack-sha1=<FILE_SHA1_HASH>`
